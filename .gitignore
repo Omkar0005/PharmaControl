@@ -1,0 +1,22 @@
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/
+.env
+/.env.local
+*.log
+*.sql
+*.sqlite3
+uploads/
+Screenshots/
+# Ignore config files that may contain database credentials or secrets
+config.php
+
+# Composer
+/composer.lock
+
+# OS files
+ehthumbs.db
+Icon?
